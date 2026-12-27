@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "gamblerplus",
+  "version": "1.0.0",
+  "name": "Gambler Plus",
+  "environment": "client",
+  "entrypoints": { "client": ["sk.gamblerplus.GamblerPlus"] },
+  "depends": { "fabricloader": ">=0.20.1", "minecraft": "~26.2", "java": ">=25", "fabric-api": "*" }
+}
